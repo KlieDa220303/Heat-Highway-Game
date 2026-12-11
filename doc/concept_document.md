@@ -20,7 +20,7 @@ Das Fernwärmezentrum ist bereits an mehrere Gaskraftwerke verbunden, das Ziel d
 
 Das Tutorial ist es, eine Müllverbrennungsanlage mit dem Verteilerzentrum zu verbinden (das könnte auch jeder andere Erzeuger sein). Das Ziel davon ist es, dem Spieler das Platzieren von Rohren beizubringen.
 
-Danach poppen immer wieder Partnerfirmen auf, die man zum Zentrum verbinden soll. Um diese nutzbar zu machen, müssen Gebäude verwendet werden, die Gebäude werden auch, eines mit jeder Partnerfirma (passendes z. B. Firma liefert 130° -> Kombinator zum Abmischen).
+Danach poppen immer wieder Partnerfirmen auf, die man zum Zentrum verbinden soll. Um diese nutzbar zu machen, müssen Gebäude verwendet werden, die Gebäude werden auch, eines mit jeder Partnerfirma (passendes z. B. Firma liefert 130° -> Kombinator zum Abmischen) freigeschalter.
 
 Man startet im Sommer zu Mittag, wo der Verbrauch niedrig ist, und spielt im ersten Level bis zum Abend, an dem der Verbrauch steigt. Danach geht es in den Winter über, in dem der Verbrauch höher ist, man spielt wieder von Mittag bis Abend.
 
