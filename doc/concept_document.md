@@ -1,81 +1,81 @@
-## Heat Higway Videospiel Konzept
+## Heat Highway Videospiel-Konzept
 
-übersetzng schon früh bedenken DE, EN, ...
-mit ? markierte sachen sind ideen die nicht zwingend inkludiert werden müssen
-Keine Kosten oder geld im spiel!
+Übersetzung schon früh bedenken DE, EN, ...
+Mit ? markierte Sachen sind Ideen, die nicht zwingend inkludiert werden müssen.
+Keine Kosten oder Geld im Spiel!
 
-## konzept intro (interactive cutscene)
+## Konzept Intro (Interactive Cutscene)
 
-der spieler steht vor einer heizung, der raum ist von einer schicht eis umhüllt (oder ähnliche effekte, ziel der spieler soll verleitet werden den heizknopf zu drehen)
+Der Spieler steht vor einer Heizung, der Raum ist von einer Schicht Eis umhüllt (oder ähnliche Effekte, Ziel der Spieler soll verleitet werden, den Heizknopf zu drehen).
 
-in vr physich drehen, non vr mit button promt (zb. drücke e)
+In VR physisch drehen, Non-VR mit Button-Prompt (z. B. drücke E).
 
-danach geht das spiel über in einen topdown strategie sicht
+Danach geht das Spiel über in eine Top-down-Strategie-Sicht.
 
-## wie funktioniert das spiel?/Ablauf
+## Wie funktioniert das Spiel?/Ablauf
 
-auf einer ?höhen -Karte von linz steht das fernwährme verteilerzentrum (name nicht final), ein Gebeude zu dem viele fernwähreme leitungen angeschlossen werden können. dieses gebeude ist zu einer großen heizung am himmel verbunden die den gesamten verbrauch symbolisiert, diese glüht mehr oder weniger angepasst and den vom spiel verlangten output (an wärme)
+Auf einer ?Höhen-Karte von Linz steht das Fernwärme-Verteilerzentrum (Name nicht final), ein Gebäude, zu dem viele Fernwärmeleitungen angeschlossen werden können. Dieses Gebäude ist zu einer großen Heizung am Himmel verbunden, die den gesamten Verbrauch symbolisiert, diese glüht mehr oder weniger angepasst an den vom Spiel verlangten Output (an Wärme).
 
-das fernwährem zentrum ist bereits an mehrere gaßkraftwerke verbunden, das zeil des spiel ist es die nutzung diser nicht erneuerbaren kraftwerke zu reduzeiren, wenn die nicht erneuerbaren nicht gebraucht werden höhren sie auf zu rauchen und der nebel im spiel wird weniger.
+Das Fernwärmezentrum ist bereits an mehrere Gaskraftwerke verbunden, das Ziel des Spiels ist es, die Nutzung dieser nicht erneuerbaren Kraftwerke zu reduzieren, wenn die nicht erneuerbaren nicht gebraucht werden, hören sie auf zu rauchen und der Nebel im Spiel wird weniger.
 
-das tutorial ist es eine müllverbrennungsanlage mit dem verteilerzentrum zu verbinden (das könnte auch jeder ndere erzeuger sein). das ziel davon ist es dem spieler das plaziern von rohre beizubringen.
+Das Tutorial ist es, eine Müllverbrennungsanlage mit dem Verteilerzentrum zu verbinden (das könnte auch jeder andere Erzeuger sein). Das Ziel davon ist es, dem Spieler das Platzieren von Rohren beizubringen.
 
-danch poppen immer wider partnerfirmen auf die man zum zentrum verbinden soll. um diese nutzbar zu machen müssen gebeuder verwendet werden, die gebeuder werden uch, eines mit jeder partnerfirma (passendes zb. firma liefert 130° -> kombinator zum abmischen)
+Danach poppen immer wieder Partnerfirmen auf, die man zum Zentrum verbinden soll. Um diese nutzbar zu machen, müssen Gebäude verwendet werden, die Gebäude werden auch, eines mit jeder Partnerfirma (passendes z. B. Firma liefert 130° -> Kombinator zum Abmischen).
 
-man started im sommer zu mittag wo der verbrauch niedrig ist und spielt im ersten level bis zum abend an dem der verbruch steigt. dnch geht es in den winter über indem der verbruch höher ist, man spielt wieder von mittag bis abend
+Man startet im Sommer zu Mittag, wo der Verbrauch niedrig ist, und spielt im ersten Level bis zum Abend, an dem der Verbrauch steigt. Danach geht es in den Winter über, in dem der Verbrauch höher ist, man spielt wieder von Mittag bis Abend.
 
-nach dem ersten level sollte eine gewisse infrastruktur mit speichern stehen. wenn zu viel produziert wird, wird die hize and die luft oder donau abgegeben, desswegen sollen speicher gebaut werden.
-diese speicher werden dann im winter aufgebrucht und zur not werden auch die gaß-kraftwerke wieder eingeschltet.
+Nach dem ersten Level sollte eine gewisse Infrastruktur mit Speichern stehen. Wenn zu viel produziert wird, wird die Hitze an die Luft oder Donau abgegeben, deswegen sollen Speicher gebaut werden.
+Diese Speicher werden dann im Winter aufgebraucht und zur Not werden auch die Gaskraftwerke wieder eingeschaltet.
 
 ### Das Ziel
 
-das ziel spels ist es die erneuerbren erzeugers soweit auszubauen dass die nicht erneuerbern nichtmehr benutzt werden müssen
+Das Ziel des Spiels ist es, die erneuerbaren Erzeuger so weit auszubauen, dass die nicht erneuerbaren nicht mehr benutzt werden müssen.
 
-## Spiel-gegenstände/Gebaude
+## Spielgegenstände/Gebäude
 
 ### Rohre
 
-ein kurzes rohr das an beiden seiten gezogen werden kann um es zu verlängern, es snappt zu verbinderpunkte wobei eine seite ein verbraucher und die andere ein liferanten sein muss , die echte verbindung gescheiht im backend.
-? umso länger rohre sind desto mehr fällt die tempertur bis zum ende (nur leicht immer unter 10 grad zb)
-die Flowrate ist ein fixer wert der angezeigt wird und durch eine schnellere animation oder indiktor auf den rohren angezeigt wird
+Ein kurzes Rohr, das an beiden Seiten gezogen werden kann, um es zu verlängern, es snappt zu Verbinderpunkten, wobei eine Seite ein Verbraucher und die andere ein Lieferant sein muss, die echte Verbindung geschieht im Backend.
+? Umso länger Rohre sind, desto mehr fällt die Temperatur bis zum Ende (nur leicht, immer unter 10 Grad z. B.).
+Die Flowrate ist ein fixer Wert, der angezeigt wird und durch eine schnellere Animation oder Indikator auf den Rohren angezeigt wird.
 
-### Fernwährme-Verteilerzentrum (Gebeude)
+### Fernwärme-Verteilerzentrum (Gebäude)
 
-an dieses gebeude werden alle erzeuger angeschlossen, jeder anschluss nimmt jede flowrate aber nicht jede temperatur (werte zb. zwischen 90° und 110°) aus gameplay gründen
-ds verteilerzentrum ist zu der großen heizung am himmel verbunden
+An dieses Gebäude werden alle Erzeuger angeschlossen, jeder Anschluss nimmt jede Flowrate, aber nicht jede Temperatur (Werte z. B. zwischen 90° und 110°) aus Gameplay-Gründen.
+Das Verteilerzentrum ist zu der großen Heizung am Himmel verbunden.
 
-### Die große Heizung im himmel
+### Die große Heizung im Himmel
 
-muss nicht wirklich im himmel sein
-ist eine veranschaulichung des verbrauches des gesamten systems
-verbrucht abhängig von tageszeit (morgen und bends viel zu mittag wenig) unterschiedlich viel hitze. ?flowrate verbrauch
+Muss nicht wirklich im Himmel sein.
+Ist eine Veranschaulichung des Verbrauches des gesamten Systems.
+Verbraucht abhängig von Tageszeit (morgen und abends viel, zu Mittag wenig) unterschiedlich viel Hitze. ?Flowrate-Verbrauch
 
-### Gaß kraftwerke
+### Gaskraftwerke
 
-erzeuger
-nicht erneuerbare kraftwerke die viel co2 verursachen. der co2 ausstoß wird durch rauch aus dem schornstein und je nach verbruch mehr nebel/smog im himmel oder über der karte
-wird der smog verringert kommt die sonne raus und der kontrast geht nach oben
-das zeil ist es, diese kraftwerke nichtmehr zu benutzen
+Erzeuger
+Nicht erneuerbare Kraftwerke, die viel CO2 verursachen. Der CO2-Ausstoß wird durch Rauch aus dem Schornstein und je nach Verbrauch mehr Nebel/Smog im Himmel oder über der Karte.
+Wird der Smog verringert, kommt die Sonne raus und der Kontrast geht nach oben.
+Das Ziel ist es, diese Kraftwerke nicht mehr zu benutzen.
 
-### Partnerfirmen-Gebaude
+### Partnerfirmen-Gebäude
 
-erzeuger
-poppen nacheinander auf ihren wirklichen positionen (wo sie im echten leben auch stehen) auf der karte auf
-sind erneuerbar (im spiel)
-leifern je nach firma mehr oder weniger wsser mit einer gewissen tempertur (flow und temp je firma fix definiert)
-der output ist immer konsistent
+Erzeuger
+Poppen nacheinander auf ihren wirklichen Positionen (wo sie im echten Leben auch stehen) auf der Karte auf.
+Sind erneuerbar (im Spiel).
+Liefern je nach Firma mehr oder weniger Wasser mit einer gewissen Temperatur (Flow und Temp je Firma fix definiert).
+Der Output ist immer konsistent.
 
 ### Speicher
 
-hat einen input und einen output
-speichert eine gewisse menge eingespeißtes wasser
-gibt automatisch wasser ab sobld der verbrauch steigt (über den wert der von erneuerbaren quellen gedeckt werden kann)
+Hat einen Input und einen Output.
+Speichert eine gewisse Menge eingespeistes Wasser.
+Gibt automatisch Wasser ab, sobald der Verbrauch steigt (über den Wert, der von erneuerbaren Quellen gedeckt werden kann).
 
-### ?wärmepumpe
+### ?Wärmepumpe
 
-erhöht die temperatur des eingespeißten wassers
-?kosten oder downside (da wir keine kosten erwähnen)
+Erhöht die Temperatur des eingespeisten Wassers.
+?Kosten oder Downside (da wir keine Kosten erwähnen)
 
-### wärme kombintor
+### Wärmekombinator
 
-hat 2 inputs, gibt wsser mit gemittelter temperatur (abhänging von flow) aus mit addiertem flow
+Hat 2 Inputs, gibt Wasser mit gemittelter Temperatur (abhängig von Flow) aus mit addiertem Flow.
