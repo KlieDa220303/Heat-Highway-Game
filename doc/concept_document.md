@@ -80,3 +80,5 @@ Erhöht die Temperatur des eingespeisten Wassers.
 ### Wärmekombinator
 
 Hat 2 Inputs, gibt Wasser mit gemittelter Temperatur (abhängig von Flow) aus mit addiertem Flow.
+
+<img width="1440" height="1152" alt="image" src="https://github.com/user-attachments/assets/3d4c6e46-51fe-4b61-b01a-4ee4e3be27f4" />
