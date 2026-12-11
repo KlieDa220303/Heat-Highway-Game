@@ -30,6 +30,7 @@ Diese Speicher werden dann im Winter aufgebraucht und zur Not werden auch die Ga
 ### Das Ziel
 
 Das Ziel des Spiels ist es, die erneuerbaren Erzeuger so weit auszubauen, dass die nicht erneuerbaren nicht mehr benutzt werden müssen.
+Es wird ein Score zurückgegeben und auf einem Ranking angezeigt.
 
 ## Spielgegenstände/Gebäude
 
